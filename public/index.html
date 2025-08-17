@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta de Opinión</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>¿Qué opinas de la clase?</h1>
+    
+    <div class="form-group">
+      <input type="text" id="idInput" placeholder="Ingresa tu ID">
+      <input type="tel" id="telefonoInput" placeholder="Teléfono (opcional)">
+      <div id="nombre" class="nombre-display"></div>
+    </div>
+
+    <div class="opinion-options">
+      <p>Selecciona tu opinión:</p>
+      <div class="track">
+        <button class="car-btn" data-opinion="excelente">
+          <span class="car-emoji">🚀</span>
+          <span class="car-label">Excelente</span>
+        </button>
+        <button class="car-btn" data-opinion="buena">
+          <span class="car-emoji">🏎️</span>
+          <span class="car-label">Buena</span>
+        </button>
+        <button class="car-btn" data-opinion="regular">
+          <span class="car-emoji">🚗</span>
+          <span class="car-label">Regular</span>
+        </button>
+        <button class="car-btn" data-opinion="mala">
+          <span class="car-emoji">🚜</span>
+          <span class="car-label">Mala</span>
+        </button>
+        <div class="finish-line"></div>
+      </div>
+    </div>
+
+    <div id="message" class="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
